@@ -1,0 +1,2 @@
+# AccessPath v15 demo
+98 Django tests passed on SQLite, including route parity, lounge-only entry and search names. No route edges or Admin access rules changed. Browser test on Chromium covered the route planner link into the 3D campus, five view modes and both washroom queries. See Building.png. Standalone file uses inline SVG geometry and requires no server. Building facades, windows and stairs are conceptual. Routing remains in 2D. Windows launcher and PostgreSQL were not exercised here. Older log files and screenshots refer to the original v13 baseline.

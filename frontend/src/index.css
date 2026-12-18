@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* colours the SVG map uses */
+:root { --ink: #172033; --route: #f2b705; --closed: #c8102e; --go: #17804a; --access: #1d4687; }
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-slate-100 text-ink antialiased; font-size: 16px; }
+  :focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+  h1, h2, h3 { text-wrap: balance; }
+  [tabindex="-1"]:focus { outline: none; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl bg-white shadow-card ring-1 ring-slate-200/70; }
+  .btn { @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl px-4 font-bold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-navy-700 text-white hover:bg-navy-800; }
+  .btn-gold { @apply btn bg-gold-400 text-navy-950 hover:bg-gold-300; }
+  .btn-ghost { @apply btn bg-white text-ink ring-1 ring-slate-300 hover:bg-slate-50; }
+  .btn-danger { @apply btn bg-white text-stop ring-1 ring-red-200 hover:bg-red-50; }
+  .btn-sm { @apply min-h-[36px] rounded-lg px-3 text-sm; }
+  .label { @apply mb-1.5 block text-sm font-bold text-slate-700; }
+  .input { @apply block min-h-[46px] w-full rounded-xl border border-slate-300 bg-white px-3.5 text-[16px] text-ink placeholder:text-slate-400 focus:border-navy-500 focus:outline-none focus:ring-4 focus:ring-navy-100; }
+  .input-error { @apply border-stop focus:border-stop focus:ring-red-100; }
+  .field-error { @apply mt-1.5 text-sm font-bold text-stop; }
+  .hint { @apply mt-1.5 text-sm text-slate-500; }
+  .chip { @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-bold; }
+  .section-title { @apply text-lg font-bold text-ink; }
+}
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* SVG map details (MapViewer) */
+.place-dot { fill: #fff; stroke: var(--access); stroke-width: 2; transition: r .12s; }
+.place.dim .place-dot { stroke: #8a96a3; }
+.place.interactive { cursor: pointer; }
+.place.interactive:hover .place-dot, .place.interactive:focus .place-dot { r: 8; fill: var(--access); stroke: var(--ink); }
+.place:focus { outline: none; }
+.exit-tag rect { fill: var(--ink); }
+.exit-tag text { fill: #fff; font: 700 16px "Atkinson Hyperlegible", Verdana, sans-serif; }
