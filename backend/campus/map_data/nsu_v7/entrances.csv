@@ -1,0 +1,18 @@
+id,name,sides
+F1-EXHIBITION,Exhibition,W / S
+F1-LIBRARY,Library building,S
+F1-CLUB-OFFICE-08,8,E
+F1-CAFETERIA-2,Cafeteria 2,W / W / E / E
+F1-CAFETERIA-1,Cafeteria 1,W / W
+F1-FEMALE-LOUNGE,Female lounge,NE
+F1-MALE-LOUNGE,Male lounge,NW
+F1-ADMIN,Administration,N / N
+F1-PRAYER-NAC,Prayer hall,N
+F1-PRAYER-SAC,Prayer hall,N
+F1-MAIN-ENTRANCE,Main entrance,N
+F2-ADMIN,Administration,N / N
+F2-STUDENT-AFFAIRS,Student Affairs Building,S
+F2-LIBRARY,NSU Central Library,S
+F2-NAC-211,NAC 211   /   Exam hall,S
+F3-ADMIN,Administration,N / N
+F3-NAC-311,NAC 311   /   Exam hall,S

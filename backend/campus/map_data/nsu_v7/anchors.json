@@ -1,0 +1,219 @@
+{
+  "frame": "NSU-v7",
+  "viewBox": [
+    0,
+    0,
+    1000,
+    1200
+  ],
+  "origin": "upper left, x right, y down",
+  "order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "referencePixels": [
+    2000,
+    2400
+  ],
+  "referenceScale": 2,
+  "corridorOrder": {
+    "SAC": [
+      "SAC-CORRIDOR-UPPER",
+      "SAC-CORRIDOR-TURN",
+      "SAC-CORRIDOR"
+    ]
+  },
+  "nominalBayMM": 8520,
+  "nominalBaySVG": 44,
+  "grid": "Numbered axes 1\u201326 run down, A\u2013N run left. Use the photo for partial bays.",
+  "svgToClockwisePhoto": [
+    [
+      1.5506223746426424,
+      -0.07070570346447118,
+      220.71477015630649
+    ],
+    [
+      0.09729516767676658,
+      1.4808606573136283,
+      82.6933029647453
+    ],
+    [
+      4.4374247458717714e-05,
+      -4.44357048894113e-05,
+      1.0
+    ]
+  ],
+  "notes": "Schematic shared anchors. Uniform lift size 51 by 15. Shared core rectangles contain the two lifts and the common stair landing. Upper stair enclosures may continue past the landing. The photograph registration remains a reference for the original plan. These updated bays are schematic.",
+  "anchors": {
+    "ADMIN": {
+      "svg": [
+        320,
+        866,
+        354,
+        179
+      ],
+      "pixels": [
+        640,
+        1732,
+        708,
+        358
+      ]
+    },
+    "NAC-SHELL": {
+      "svg": [
+        315,
+        344,
+        105,
+        522
+      ],
+      "pixels": [
+        630,
+        688,
+        210,
+        1044
+      ]
+    },
+    "NAC-CORRIDOR": {
+      "svg": [
+        366,
+        344,
+        37,
+        390
+      ],
+      "pixels": [
+        732,
+        688,
+        74,
+        780
+      ]
+    },
+    "SAC-SHELL": {
+      "svg": [
+        500,
+        344,
+        175,
+        522
+      ],
+      "pixels": [
+        1000,
+        688,
+        350,
+        1044
+      ]
+    },
+    "SAC-CORRIDOR": {
+      "svg": [
+        576,
+        520,
+        48,
+        214
+      ],
+      "pixels": [
+        1152,
+        1040,
+        96,
+        428
+      ]
+    },
+    "SAC-CORRIDOR-UPPER": {
+      "svg": [
+        500,
+        344,
+        37,
+        176
+      ],
+      "pixels": [
+        1000,
+        688,
+        74,
+        352
+      ]
+    },
+    "SAC-CORRIDOR-TURN": {
+      "svg": [
+        500,
+        520,
+        124,
+        39
+      ],
+      "pixels": [
+        1000,
+        1040,
+        248,
+        78
+      ]
+    },
+    "PLAZA": {
+      "svg": [
+        413,
+        561,
+        162,
+        172
+      ],
+      "pixels": [
+        826,
+        1122,
+        324,
+        344
+      ]
+    },
+    "NAC-CORE-1": {
+      "svg": [
+        315,
+        466,
+        51,
+        45
+      ],
+      "pixels": [
+        630,
+        932,
+        102,
+        90
+      ]
+    },
+    "NAC-CORE-2": {
+      "svg": [
+        315,
+        638,
+        51,
+        45
+      ],
+      "pixels": [
+        630,
+        1276,
+        102,
+        90
+      ]
+    },
+    "SAC-CORE-1": {
+      "svg": [
+        624,
+        484,
+        51,
+        45
+      ],
+      "pixels": [
+        1248,
+        968,
+        102,
+        90
+      ]
+    },
+    "SAC-CORE-2": {
+      "svg": [
+        624,
+        658,
+        51,
+        45
+      ],
+      "pixels": [
+        1248,
+        1316,
+        102,
+        90
+      ]
+    }
+  }
+}

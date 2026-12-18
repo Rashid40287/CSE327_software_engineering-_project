@@ -1,0 +1,860 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="floor1" viewBox="0 0 1000 1200" width="1000" height="1200">
+  <title>NSU • Ground floor</title>
+  <g id="layer-structure">
+    <rect x="0" y="0" width="1000" height="1200" fill="#f8fafb" />
+    <rect x="320" y="866" width="354" height="179" fill="none" id="F1-ADMIN-REFERENCE" data-anchor="ADMIN" />
+    <rect x="315" y="344" width="105" height="522" fill="none" id="F1-NAC-SHELL-REFERENCE" data-anchor="NAC-SHELL" />
+    <rect x="366" y="344" width="37" height="390" fill="none" id="F1-NAC-CORRIDOR-REFERENCE" data-anchor="NAC-CORRIDOR" />
+    <rect x="500" y="344" width="175" height="522" fill="none" id="F1-SAC-SHELL-REFERENCE" data-anchor="SAC-SHELL" />
+    <rect x="576" y="520" width="48" height="214" fill="none" id="F1-SAC-CORRIDOR-REFERENCE" data-anchor="SAC-CORRIDOR" />
+    <rect x="500" y="344" width="37" height="176" fill="none" id="F1-SAC-CORRIDOR-UPPER-REFERENCE" data-anchor="SAC-CORRIDOR-UPPER" />
+    <rect x="500" y="520" width="124" height="39" fill="none" id="F1-SAC-CORRIDOR-TURN-REFERENCE" data-anchor="SAC-CORRIDOR-TURN" />
+    <rect x="413" y="561" width="162" height="172" fill="none" id="F1-PLAZA-REFERENCE" data-anchor="PLAZA" />
+    <rect x="315" y="466" width="51" height="45" fill="none" id="F1-NAC-CORE-1" data-anchor="NAC-CORE-1" />
+    <rect x="315" y="638" width="51" height="45" fill="none" id="F1-NAC-CORE-2" data-anchor="NAC-CORE-2" />
+    <rect x="624" y="484" width="51" height="45" fill="none" id="F1-SAC-CORE-1" data-anchor="SAC-CORE-1" />
+    <rect x="624" y="658" width="51" height="45" fill="none" id="F1-SAC-CORE-2" data-anchor="SAC-CORE-2" />
+    <rect x="315" y="344" width="360" height="522" fill="#ffffff" />
+    <rect x="320" y="866" width="354" height="179" fill="#edf2f5" id="F1-ADMIN" />
+    <rect x="402" y="342" width="96" height="46" fill="none" id="F1-FOOD-STALLS" />
+    <rect x="413" y="561" width="162" height="172" fill="#c2e8db" id="F1-PLAZA" />
+    <path d="M388 866 L432 866" stroke="#18344a" stroke-width="1.45" fill="none" />
+    <path d="M448 866 L542 866" stroke="#18344a" stroke-width="1.45" fill="none" />
+    <path d="M558 866 L587 866" stroke="#18344a" stroke-width="1.45" fill="none" />
+  </g>
+  <g id="layer-rooms">
+    <rect x="181" y="80" width="92" height="45" fill="#ffe5af" id="F1-BOOKSTORE" stroke="#18344a" stroke-width="1.45" />
+    <rect x="273" y="80" width="45" height="45" fill="#ffe5af" id="F1-PHARMACY" stroke="#18344a" stroke-width="1.45" />
+    <rect x="181" y="125" width="136" height="108" fill="#c2e8db" id="F1-EXHIBITION" stroke="#18344a" stroke-width="1.45" />
+    <rect x="122" y="175" width="27" height="44" fill="#dfe8ec" id="F1-GATE-8" stroke="#18344a" stroke-width="1.45" />
+    <rect x="318" y="130" width="29" height="104" fill="#d2e8f3" id="F1-CLUBS" stroke="#18344a" stroke-width="1.45" />
+    <rect x="240" y="262" width="74" height="38" fill="#dfe8ec" id="F1-EXHIBITION-SERVICES" stroke="#18344a" stroke-width="1.45" />
+    <rect x="363" y="74" width="107" height="181" fill="#c2e8db" id="F1-GYM" stroke="#18344a" stroke-width="1.45" />
+    <rect x="470" y="74" width="203" height="49" fill="#d2e8f3" id="F1-LIBRARY" stroke="#18344a" stroke-width="1.45" />
+    <rect x="493" y="130" width="89" height="119" fill="#c2e8db" id="F1-HEALTH-CLUB" stroke="#18344a" stroke-width="1.45" />
+    <rect x="582" y="130" width="91" height="119" fill="#dfe8ec" id="F1-SPORTS-SERVICES" stroke="#18344a" stroke-width="1.45" />
+    <rect x="362" y="260" width="40" height="41" fill="#dfe8ec" id="F1-WC-NORTH-1" stroke="#18344a" stroke-width="1.45" />
+    <rect x="402" y="260" width="27" height="41" fill="#dfe8ec" id="F1-POOL-TABLE" stroke="#18344a" stroke-width="1.45" />
+    <rect x="429" y="260" width="44" height="41" fill="#dfe8ec" id="F1-CLUB-ROOMS" stroke="#18344a" stroke-width="1.45" />
+    <rect x="473" y="260" width="50" height="41" fill="#dfe8ec" id="F1-WC-NORTH-2" stroke="#18344a" stroke-width="1.45" />
+    <rect x="540" y="260" width="130" height="41" fill="#dfe8ec" id="F1-NORTH-SERVICES" stroke="#18344a" stroke-width="1.45" />
+    <rect x="316" y="327" width="19" height="16" fill="#d2e8f3" id="F1-CLUB-OFFICE-01" stroke="#18344a" stroke-width="1.45" />
+    <rect x="346" y="327" width="19" height="16" fill="#d2e8f3" id="F1-CLUB-OFFICE-02" stroke="#18344a" stroke-width="1.45" />
+    <rect x="316" y="343" width="19" height="15" fill="#d2e8f3" id="F1-CLUB-OFFICE-03" stroke="#18344a" stroke-width="1.45" />
+    <rect x="346" y="343" width="19" height="15" fill="#d2e8f3" id="F1-CLUB-OFFICE-04" stroke="#18344a" stroke-width="1.45" />
+    <rect x="316" y="358" width="19" height="16" fill="#d2e8f3" id="F1-CLUB-OFFICE-05" stroke="#18344a" stroke-width="1.45" />
+    <rect x="346" y="358" width="19" height="16" fill="#d2e8f3" id="F1-CLUB-OFFICE-06" stroke="#18344a" stroke-width="1.45" />
+    <rect x="316" y="374" width="19" height="18" fill="#d2e8f3" id="F1-CLUB-OFFICE-07" stroke="#18344a" stroke-width="1.45" />
+    <rect x="346" y="374" width="19" height="18" fill="#d2e8f3" id="F1-CLUB-OFFICE-08" stroke="#18344a" stroke-width="1.45" />
+    <rect x="316" y="392" width="19" height="15" fill="#d2e8f3" id="F1-CLUB-OFFICE-09" stroke="#18344a" stroke-width="1.45" />
+    <rect x="346" y="392" width="19" height="15" fill="#d2e8f3" id="F1-CLUB-OFFICE-10" stroke="#18344a" stroke-width="1.45" />
+    <rect x="316" y="407" width="19" height="16" fill="#d2e8f3" id="F1-CLUB-OFFICE-11" stroke="#18344a" stroke-width="1.45" />
+    <rect x="346" y="407" width="19" height="16" fill="#d2e8f3" id="F1-CLUB-OFFICE-12" stroke="#18344a" stroke-width="1.45" />
+    <rect x="315" y="423" width="50" height="43" fill="#dfe8ec" id="F1-NAC-WC-1" stroke="#18344a" stroke-width="1.45" />
+    <rect x="402" y="342" width="24" height="18" fill="#ffe5af" id="F1-STALL-1" stroke="#18344a" stroke-width="1.45" />
+    <rect x="402" y="370" width="24" height="18" fill="#ffe5af" id="F1-STALL-5" stroke="#18344a" stroke-width="1.45" />
+    <rect x="426" y="342" width="24" height="18" fill="#ffe5af" id="F1-STALL-2" stroke="#18344a" stroke-width="1.45" />
+    <rect x="426" y="370" width="24" height="18" fill="#ffe5af" id="F1-STALL-6" stroke="#18344a" stroke-width="1.45" />
+    <rect x="450" y="342" width="24" height="18" fill="#ffe5af" id="F1-STALL-3" stroke="#18344a" stroke-width="1.45" />
+    <rect x="450" y="370" width="24" height="18" fill="#ffe5af" id="F1-STALL-7" stroke="#18344a" stroke-width="1.45" />
+    <rect x="474" y="342" width="24" height="18" fill="#ffe5af" id="F1-STALL-4" stroke="#18344a" stroke-width="1.45" />
+    <rect x="474" y="370" width="24" height="18" fill="#ffe5af" id="F1-STALL-8" stroke="#18344a" stroke-width="1.45" />
+    <rect x="402" y="388" width="98" height="131" fill="#ffe5af" id="F1-CAFETERIA-2" stroke="#18344a" stroke-width="1.45" />
+    <polygon points="537,337 673,337 673,439 617,439 617,469 537,469" fill="#ffe5af" id="F1-CAFETERIA-1" stroke="#18344a" stroke-width="1.45" />
+    <rect x="537" y="469" width="46" height="49" fill="#ffe5af" id="F1-BASIN-ROOM" stroke="#18344a" stroke-width="1.45" />
+    <rect x="583" y="469" width="27" height="49" fill="#dfe8ec" id="F1-WASH" stroke="#18344a" stroke-width="1.45" />
+    <rect x="624" y="439" width="51" height="45" fill="#dfe8ec" id="F1-SAC-WC-1" stroke="#18344a" stroke-width="1.45" />
+    <rect x="315" y="683" width="51" height="65" fill="#dfe8ec" id="F1-NAC-WC-2" stroke="#18344a" stroke-width="1.45" data-access-via="F1-FEMALE-LOUNGE" />
+    <rect x="315" y="511" width="51" height="127" fill="#dfe8ec" id="F1-NAC-ENTRANCE" stroke="#18344a" stroke-width="1.45" />
+    <rect x="624" y="703" width="51" height="45" fill="#dfe8ec" id="F1-SAC-WC-2" stroke="#18344a" stroke-width="1.45" data-access-via="F1-MALE-LOUNGE" />
+    <rect x="624" y="529" width="51" height="129" fill="#dfe8ec" id="F1-SAC-ENTRANCE" stroke="#18344a" stroke-width="1.45" />
+    <polygon points="315,748 366,748 366,735 390,735 418,777 418,866 315,866" fill="#d2e8f3" id="F1-FEMALE-LOUNGE" stroke="#18344a" stroke-width="1.45" />
+    <polygon points="573,777 601,735 624,735 624,748 675,748 675,866 573,866" fill="#d2e8f3" id="F1-MALE-LOUNGE" stroke="#18344a" stroke-width="1.45" />
+    <rect x="320" y="866" width="68" height="44" fill="#d2e8f3" id="F1-PRAYER-NAC" stroke="#18344a" stroke-width="1.45" data-access-via="F1-FEMALE-LOUNGE" />
+    <rect x="587" y="866" width="87" height="44" fill="#d2e8f3" id="F1-PRAYER-SAC" stroke="#18344a" stroke-width="1.45" data-access-via="F1-MALE-LOUNGE" />
+    <rect x="561" y="866" width="26" height="44" fill="#dfe8ec" id="F1-SECURITY" stroke="#18344a" stroke-width="1.45" />
+    <rect x="430" y="888" width="110" height="28" fill="#ffe5af" id="F1-INFO-DESK" stroke="#18344a" stroke-width="1.45" />
+    <rect x="361" y="920" width="29" height="43" fill="#dfe8ec" id="F1-ADMIN-WEST" stroke="#18344a" stroke-width="1.45" />
+    <rect x="596" y="929" width="35" height="35" fill="#dfe8ec" id="F1-ADMIN-EAST" stroke="#18344a" stroke-width="1.45" />
+    <rect x="361" y="963" width="51" height="38" fill="#dfe8ec" id="F1-ADMIN-WC-NAC" stroke="#18344a" stroke-width="1.45" />
+    <rect x="580" y="964" width="51" height="37" fill="#dfe8ec" id="F1-ADMIN-WC-SAC" stroke="#18344a" stroke-width="1.45" />
+    <rect x="434" y="1020" width="122" height="38" fill="#dfe8ec" id="F1-MAIN-ENTRANCE" stroke="#18344a" stroke-width="1.45" />
+  </g>
+  <g id="layer-vertical">
+    <rect x="315" y="466" width="51" height="15" fill="#a8e1d6" id="F1-NAC-LIFT-1A" stroke="#18344a" stroke-width="1.45" data-step-free="true" data-kind="lift" data-core="F1-NAC-CORE-1" />
+    <rect x="315" y="481" width="51" height="15" fill="#a8e1d6" id="F1-NAC-LIFT-1B" stroke="#18344a" stroke-width="1.45" data-step-free="true" data-kind="lift" data-core="F1-NAC-CORE-1" />
+    <rect x="315" y="496" width="51" height="15" fill="#ffdbb7" id="F1-NAC-STAIR-1" stroke="#18344a" stroke-width="1.45" data-step-free="false" data-kind="stair" data-core="F1-NAC-CORE-1" />
+    <rect x="315" y="638" width="51" height="15" fill="#ffdbb7" id="F1-NAC-STAIR-2" stroke="#18344a" stroke-width="1.45" data-step-free="false" data-kind="stair" data-core="F1-NAC-CORE-2" />
+    <rect x="315" y="653" width="51" height="15" fill="#a8e1d6" id="F1-NAC-LIFT-2A" stroke="#18344a" stroke-width="1.45" data-step-free="true" data-kind="lift" data-core="F1-NAC-CORE-2" />
+    <rect x="315" y="668" width="51" height="15" fill="#a8e1d6" id="F1-NAC-LIFT-2B" stroke="#18344a" stroke-width="1.45" data-step-free="true" data-kind="lift" data-core="F1-NAC-CORE-2" />
+    <rect x="624" y="484" width="51" height="15" fill="#a8e1d6" id="F1-SAC-LIFT-1A" stroke="#18344a" stroke-width="1.45" data-step-free="true" data-kind="lift" data-core="F1-SAC-CORE-1" />
+    <rect x="624" y="499" width="51" height="15" fill="#a8e1d6" id="F1-SAC-LIFT-1B" stroke="#18344a" stroke-width="1.45" data-step-free="true" data-kind="lift" data-core="F1-SAC-CORE-1" />
+    <rect x="624" y="514" width="51" height="15" fill="#ffdbb7" id="F1-SAC-STAIR-1" stroke="#18344a" stroke-width="1.45" data-step-free="false" data-kind="stair" data-core="F1-SAC-CORE-1" />
+    <rect x="624" y="658" width="51" height="15" fill="#ffdbb7" id="F1-SAC-STAIR-2" stroke="#18344a" stroke-width="1.45" data-step-free="false" data-kind="stair" data-core="F1-SAC-CORE-2" />
+    <rect x="624" y="673" width="51" height="15" fill="#a8e1d6" id="F1-SAC-LIFT-2A" stroke="#18344a" stroke-width="1.45" data-step-free="true" data-kind="lift" data-core="F1-SAC-CORE-2" />
+    <rect x="624" y="688" width="51" height="15" fill="#a8e1d6" id="F1-SAC-LIFT-2B" stroke="#18344a" stroke-width="1.45" data-step-free="true" data-kind="lift" data-core="F1-SAC-CORE-2" />
+    <g id="F1-PLAZA-STAIR" data-step-free="false">
+      <rect x="426" y="581" width="24" height="24" fill="#ffdbb7" id="F1-PLAZA-STAIR-NAC" stroke="#18344a" stroke-width="1.45" data-step-free="false" data-kind="stair" />
+      <rect x="538" y="581" width="24" height="24" fill="#ffdbb7" id="F1-PLAZA-STAIR-SAC" stroke="#18344a" stroke-width="1.45" data-step-free="false" data-kind="stair" />
+    </g>
+  </g>
+  <g id="layer-doors">
+    <g id="DOOR-F1-NAC-LIFT-1A" data-room="F1-NAC-LIFT-1A" data-x="366" data-y="473.5" data-side="E" data-width="12" data-evidence="estimated" data-style="sliding" data-swing="none">
+      <title>DOOR-F1-NAC-LIFT-1A • sliding • estimated</title>
+      <path d="M366.0 467.5 L366.0 479.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M367.25 467.5 L364.75 467.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M367.25 479.5 L364.75 479.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M365.0 467.5 L365.0 473.5" stroke="#087970" stroke-width="1.4" fill="none" />
+      <path d="M367.0 473.5 L367.0 479.5" stroke="#087970" stroke-width="1.4" fill="none" />
+    </g>
+    <g id="DOOR-F1-NAC-LIFT-1B" data-room="F1-NAC-LIFT-1B" data-x="366" data-y="488.5" data-side="E" data-width="12" data-evidence="estimated" data-style="sliding" data-swing="none">
+      <title>DOOR-F1-NAC-LIFT-1B • sliding • estimated</title>
+      <path d="M366.0 482.5 L366.0 494.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M367.25 482.5 L364.75 482.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M367.25 494.5 L364.75 494.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M365.0 482.5 L365.0 488.5" stroke="#087970" stroke-width="1.4" fill="none" />
+      <path d="M367.0 488.5 L367.0 494.5" stroke="#087970" stroke-width="1.4" fill="none" />
+    </g>
+    <g id="DOOR-F1-NAC-STAIR-1" data-room="F1-NAC-STAIR-1" data-x="366" data-y="503.5" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-NAC-STAIR-1 • single • estimated</title>
+      <path d="M366.0 499.5 L366.0 507.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M367.25 499.5 L364.75 499.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M367.25 507.5 L364.75 507.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="366.0" y1="499.5" x2="358.0" y2="499.5" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M366.0 507.5 A8 8 0 0 1 358.0 499.5" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-NAC-STAIR-2" data-room="F1-NAC-STAIR-2" data-x="366" data-y="645.5" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-NAC-STAIR-2 • single • estimated</title>
+      <path d="M366.0 641.5 L366.0 649.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M367.25 641.5 L364.75 641.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M367.25 649.5 L364.75 649.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="366.0" y1="641.5" x2="358.0" y2="641.5" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M366.0 649.5 A8 8 0 0 1 358.0 641.5" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-NAC-LIFT-2A" data-room="F1-NAC-LIFT-2A" data-x="366" data-y="660.5" data-side="E" data-width="12" data-evidence="estimated" data-style="sliding" data-swing="none">
+      <title>DOOR-F1-NAC-LIFT-2A • sliding • estimated</title>
+      <path d="M366.0 654.5 L366.0 666.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M367.25 654.5 L364.75 654.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M367.25 666.5 L364.75 666.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M365.0 654.5 L365.0 660.5" stroke="#087970" stroke-width="1.4" fill="none" />
+      <path d="M367.0 660.5 L367.0 666.5" stroke="#087970" stroke-width="1.4" fill="none" />
+    </g>
+    <g id="DOOR-F1-NAC-LIFT-2B" data-room="F1-NAC-LIFT-2B" data-x="366" data-y="675.5" data-side="E" data-width="12" data-evidence="estimated" data-style="sliding" data-swing="none">
+      <title>DOOR-F1-NAC-LIFT-2B • sliding • estimated</title>
+      <path d="M366.0 669.5 L366.0 681.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M367.25 669.5 L364.75 669.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M367.25 681.5 L364.75 681.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M365.0 669.5 L365.0 675.5" stroke="#087970" stroke-width="1.4" fill="none" />
+      <path d="M367.0 675.5 L367.0 681.5" stroke="#087970" stroke-width="1.4" fill="none" />
+    </g>
+    <g id="DOOR-F1-SAC-LIFT-1A" data-room="F1-SAC-LIFT-1A" data-x="624" data-y="491.5" data-side="W" data-width="12" data-evidence="estimated" data-style="sliding" data-swing="none">
+      <title>DOOR-F1-SAC-LIFT-1A • sliding • estimated</title>
+      <path d="M624.0 497.5 L624.0 485.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M622.75 497.5 L625.25 497.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M622.75 485.5 L625.25 485.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M625.0 497.5 L625.0 491.5" stroke="#087970" stroke-width="1.4" fill="none" />
+      <path d="M623.0 491.5 L623.0 485.5" stroke="#087970" stroke-width="1.4" fill="none" />
+    </g>
+    <g id="DOOR-F1-SAC-LIFT-1B" data-room="F1-SAC-LIFT-1B" data-x="624" data-y="506.5" data-side="W" data-width="12" data-evidence="estimated" data-style="sliding" data-swing="none">
+      <title>DOOR-F1-SAC-LIFT-1B • sliding • estimated</title>
+      <path d="M624.0 512.5 L624.0 500.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M622.75 512.5 L625.25 512.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M622.75 500.5 L625.25 500.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M625.0 512.5 L625.0 506.5" stroke="#087970" stroke-width="1.4" fill="none" />
+      <path d="M623.0 506.5 L623.0 500.5" stroke="#087970" stroke-width="1.4" fill="none" />
+    </g>
+    <g id="DOOR-F1-SAC-STAIR-1" data-room="F1-SAC-STAIR-1" data-x="624" data-y="521.5" data-side="W" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-SAC-STAIR-1 • single • estimated</title>
+      <path d="M624.0 525.5 L624.0 517.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M622.75 525.5 L625.25 525.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M622.75 517.5 L625.25 517.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="624.0" y1="525.5" x2="632.0" y2="525.5" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M624.0 517.5 A8 8 0 0 1 632.0 525.5" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-SAC-STAIR-2" data-room="F1-SAC-STAIR-2" data-x="624" data-y="665.5" data-side="W" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-SAC-STAIR-2 • single • estimated</title>
+      <path d="M624.0 669.5 L624.0 661.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M622.75 669.5 L625.25 669.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M622.75 661.5 L625.25 661.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="624.0" y1="669.5" x2="632.0" y2="669.5" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M624.0 661.5 A8 8 0 0 1 632.0 669.5" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-SAC-LIFT-2A" data-room="F1-SAC-LIFT-2A" data-x="624" data-y="680.5" data-side="W" data-width="12" data-evidence="estimated" data-style="sliding" data-swing="none">
+      <title>DOOR-F1-SAC-LIFT-2A • sliding • estimated</title>
+      <path d="M624.0 686.5 L624.0 674.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M622.75 686.5 L625.25 686.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M622.75 674.5 L625.25 674.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M625.0 686.5 L625.0 680.5" stroke="#087970" stroke-width="1.4" fill="none" />
+      <path d="M623.0 680.5 L623.0 674.5" stroke="#087970" stroke-width="1.4" fill="none" />
+    </g>
+    <g id="DOOR-F1-SAC-LIFT-2B" data-room="F1-SAC-LIFT-2B" data-x="624" data-y="695.5" data-side="W" data-width="12" data-evidence="estimated" data-style="sliding" data-swing="none">
+      <title>DOOR-F1-SAC-LIFT-2B • sliding • estimated</title>
+      <path d="M624.0 701.5 L624.0 689.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M622.75 701.5 L625.25 701.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M622.75 689.5 L625.25 689.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M625.0 701.5 L625.0 695.5" stroke="#087970" stroke-width="1.4" fill="none" />
+      <path d="M623.0 695.5 L623.0 689.5" stroke="#087970" stroke-width="1.4" fill="none" />
+    </g>
+    <g id="DOOR-F1-BOOKSTORE" data-room="F1-BOOKSTORE" data-x="227.0" data-y="80" data-side="N" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-BOOKSTORE • single • estimated</title>
+      <path d="M223.0 80.0 L231.0 80.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M223.0 78.75 L223.0 81.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M231.0 78.75 L231.0 81.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="223.0" y1="80.0" x2="223.0" y2="88.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M231.0 80.0 A8 8 0 0 1 223.0 88.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-PHARMACY" data-room="F1-PHARMACY" data-x="295.5" data-y="80" data-side="N" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-PHARMACY • single • estimated</title>
+      <path d="M291.5 80.0 L299.5 80.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M291.5 78.75 L291.5 81.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M299.5 78.75 L299.5 81.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="291.5" y1="80.0" x2="291.5" y2="88.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M299.5 80.0 A8 8 0 0 1 291.5 88.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-EXHIBITION" data-room="F1-EXHIBITION" data-x="181" data-y="197" data-side="W" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-EXHIBITION • double • plan symbol</title>
+      <path d="M181.0 205.0 L181.0 189.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M179.75 205.0 L182.25 205.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M179.75 189.0 L182.25 189.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="181.0" y1="205.0" x2="189.0" y2="205.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M181.0 197.0 A8 8 0 0 1 189.0 205.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="181.0" y1="189.0" x2="189.0" y2="189.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M181.0 197.0 A8 8 0 0 0 189.0 189.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-EXHIBITION-2" data-room="F1-EXHIBITION" data-x="226" data-y="233" data-side="S" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-EXHIBITION-2 • double • plan symbol</title>
+      <path d="M234.0 233.0 L218.0 233.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M234.0 234.25 L234.0 231.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M218.0 234.25 L218.0 231.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="234.0" y1="233.0" x2="234.0" y2="225.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M226.0 233.0 A8 8 0 0 1 234.0 225.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="218.0" y1="233.0" x2="218.0" y2="225.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M226.0 233.0 A8 8 0 0 0 218.0 225.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-GATE-8" data-room="F1-GATE-8" data-x="149" data-y="197.0" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-GATE-8 • single • estimated</title>
+      <path d="M149.0 193.0 L149.0 201.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M150.25 193.0 L147.75 193.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M150.25 201.0 L147.75 201.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="149.0" y1="193.0" x2="141.0" y2="193.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M149.0 201.0 A8 8 0 0 1 141.0 193.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUBS" data-room="F1-CLUBS" data-x="347" data-y="182.0" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUBS • single • estimated</title>
+      <path d="M347.0 178.0 L347.0 186.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M348.25 178.0 L345.75 178.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M348.25 186.0 L345.75 186.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="347.0" y1="178.0" x2="339.0" y2="178.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M347.0 186.0 A8 8 0 0 1 339.0 178.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-EXHIBITION-SERVICES" data-room="F1-EXHIBITION-SERVICES" data-x="277.0" data-y="300" data-side="S" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-EXHIBITION-SERVICES • single • estimated</title>
+      <path d="M281.0 300.0 L273.0 300.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M281.0 301.25 L281.0 298.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M273.0 301.25 L273.0 298.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="281.0" y1="300.0" x2="281.0" y2="292.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M273.0 300.0 A8 8 0 0 1 281.0 292.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-GYM" data-room="F1-GYM" data-x="470" data-y="194" data-side="E" data-width="13" data-evidence="estimated" data-style="open" data-swing="none">
+      <title>DOOR-F1-GYM • open • estimated</title>
+      <path d="M470.0 187.5 L470.0 200.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M471.25 187.5 L468.75 187.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M471.25 200.5 L468.75 200.5" stroke="#18344a" stroke-width="1" fill="none" />
+    </g>
+    <g id="DOOR-F1-LIBRARY" data-room="F1-LIBRARY" data-x="482" data-y="123" data-side="S" data-width="16" data-evidence="estimated" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-LIBRARY • double • estimated</title>
+      <path d="M490.0 123.0 L474.0 123.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M490.0 124.25 L490.0 121.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M474.0 124.25 L474.0 121.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="490.0" y1="123.0" x2="490.0" y2="115.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M482.0 123.0 A8 8 0 0 1 490.0 115.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+      <line x1="474.0" y1="123.0" x2="474.0" y2="115.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M482.0 123.0 A8 8 0 0 0 474.0 115.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-HEALTH-CLUB" data-room="F1-HEALTH-CLUB" data-x="501" data-y="249" data-side="S" data-width="8" data-evidence="plan symbol" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-HEALTH-CLUB • single • plan symbol</title>
+      <path d="M505.0 249.0 L497.0 249.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M505.0 250.25 L505.0 247.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M497.0 250.25 L497.0 247.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="505.0" y1="249.0" x2="505.0" y2="241.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M497.0 249.0 A8 8 0 0 1 505.0 241.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-SPORTS-SERVICES" data-room="F1-SPORTS-SERVICES" data-x="627.5" data-y="249" data-side="S" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-SPORTS-SERVICES • single • estimated</title>
+      <path d="M631.5 249.0 L623.5 249.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M631.5 250.25 L631.5 247.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M623.5 250.25 L623.5 247.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="631.5" y1="249.0" x2="631.5" y2="241.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M623.5 249.0 A8 8 0 0 1 631.5 241.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-WC-NORTH-1" data-room="F1-WC-NORTH-1" data-x="382.0" data-y="301" data-side="S" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-WC-NORTH-1 • single • estimated</title>
+      <path d="M386.0 301.0 L378.0 301.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M386.0 302.25 L386.0 299.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M378.0 302.25 L378.0 299.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="386.0" y1="301.0" x2="386.0" y2="293.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M378.0 301.0 A8 8 0 0 1 386.0 293.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-POOL-TABLE" data-room="F1-POOL-TABLE" data-x="415.5" data-y="301" data-side="S" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-POOL-TABLE • single • estimated</title>
+      <path d="M419.5 301.0 L411.5 301.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M419.5 302.25 L419.5 299.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M411.5 302.25 L411.5 299.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="419.5" y1="301.0" x2="419.5" y2="293.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M411.5 301.0 A8 8 0 0 1 419.5 293.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-ROOMS" data-room="F1-CLUB-ROOMS" data-x="451.0" data-y="301" data-side="S" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUB-ROOMS • single • estimated</title>
+      <path d="M455.0 301.0 L447.0 301.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M455.0 302.25 L455.0 299.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M447.0 302.25 L447.0 299.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="455.0" y1="301.0" x2="455.0" y2="293.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M447.0 301.0 A8 8 0 0 1 455.0 293.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-WC-NORTH-2" data-room="F1-WC-NORTH-2" data-x="498.0" data-y="301" data-side="S" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-WC-NORTH-2 • single • estimated</title>
+      <path d="M502.0 301.0 L494.0 301.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M502.0 302.25 L502.0 299.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M494.0 302.25 L494.0 299.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="502.0" y1="301.0" x2="502.0" y2="293.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M494.0 301.0 A8 8 0 0 1 502.0 293.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-NORTH-SERVICES" data-room="F1-NORTH-SERVICES" data-x="605.0" data-y="301" data-side="S" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-NORTH-SERVICES • single • estimated</title>
+      <path d="M609.0 301.0 L601.0 301.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M609.0 302.25 L609.0 299.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M601.0 302.25 L601.0 299.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="609.0" y1="301.0" x2="609.0" y2="293.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M601.0 301.0 A8 8 0 0 1 609.0 293.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-OFFICE-01" data-room="F1-CLUB-OFFICE-01" data-x="335" data-y="337" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUB-OFFICE-01 • single • estimated</title>
+      <path d="M335.0 333.0 L335.0 341.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M336.25 333.0 L333.75 333.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M336.25 341.0 L333.75 341.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="335.0" y1="341.0" x2="327.0" y2="341.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M335.0 333.0 A8 8 0 0 0 327.0 341.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-OFFICE-02" data-room="F1-CLUB-OFFICE-02" data-x="365" data-y="337" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUB-OFFICE-02 • single • estimated</title>
+      <path d="M365.0 333.0 L365.0 341.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M366.25 333.0 L363.75 333.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M366.25 341.0 L363.75 341.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="365.0" y1="341.0" x2="357.0" y2="341.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M365.0 333.0 A8 8 0 0 0 357.0 341.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-OFFICE-03" data-room="F1-CLUB-OFFICE-03" data-x="335" data-y="349" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUB-OFFICE-03 • single • estimated</title>
+      <path d="M335.0 345.0 L335.0 353.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M336.25 345.0 L333.75 345.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M336.25 353.0 L333.75 353.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="335.0" y1="345.0" x2="327.0" y2="345.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M335.0 353.0 A8 8 0 0 1 327.0 345.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-OFFICE-04" data-room="F1-CLUB-OFFICE-04" data-x="365" data-y="349" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUB-OFFICE-04 • single • estimated</title>
+      <path d="M365.0 345.0 L365.0 353.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M366.25 345.0 L363.75 345.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M366.25 353.0 L363.75 353.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="365.0" y1="345.0" x2="357.0" y2="345.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M365.0 353.0 A8 8 0 0 1 357.0 345.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-OFFICE-05" data-room="F1-CLUB-OFFICE-05" data-x="335" data-y="368" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUB-OFFICE-05 • single • estimated</title>
+      <path d="M335.0 364.0 L335.0 372.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M336.25 364.0 L333.75 364.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M336.25 372.0 L333.75 372.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="335.0" y1="372.0" x2="327.0" y2="372.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M335.0 364.0 A8 8 0 0 0 327.0 372.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-OFFICE-06" data-room="F1-CLUB-OFFICE-06" data-x="365" data-y="368" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUB-OFFICE-06 • single • estimated</title>
+      <path d="M365.0 364.0 L365.0 372.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M366.25 364.0 L363.75 364.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M366.25 372.0 L363.75 372.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="365.0" y1="372.0" x2="357.0" y2="372.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M365.0 364.0 A8 8 0 0 0 357.0 372.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-OFFICE-07" data-room="F1-CLUB-OFFICE-07" data-x="335" data-y="380" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUB-OFFICE-07 • single • estimated</title>
+      <path d="M335.0 376.0 L335.0 384.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M336.25 376.0 L333.75 376.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M336.25 384.0 L333.75 384.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="335.0" y1="376.0" x2="327.0" y2="376.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M335.0 384.0 A8 8 0 0 1 327.0 376.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-OFFICE-08" data-room="F1-CLUB-OFFICE-08" data-x="365" data-y="383.0" data-side="E" data-width="16" data-evidence="estimated" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-CLUB-OFFICE-08 • double • estimated</title>
+      <path d="M365.0 375.0 L365.0 391.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M366.25 375.0 L363.75 375.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M366.25 391.0 L363.75 391.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="365.0" y1="375.0" x2="357.0" y2="375.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M365.0 383.0 A8 8 0 0 1 357.0 375.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+      <line x1="365.0" y1="391.0" x2="357.0" y2="391.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M365.0 383.0 A8 8 0 0 0 357.0 391.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-OFFICE-09" data-room="F1-CLUB-OFFICE-09" data-x="335" data-y="401" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUB-OFFICE-09 • single • estimated</title>
+      <path d="M335.0 397.0 L335.0 405.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M336.25 397.0 L333.75 397.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M336.25 405.0 L333.75 405.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="335.0" y1="405.0" x2="327.0" y2="405.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M335.0 397.0 A8 8 0 0 0 327.0 405.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-OFFICE-10" data-room="F1-CLUB-OFFICE-10" data-x="365" data-y="401" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUB-OFFICE-10 • single • estimated</title>
+      <path d="M365.0 397.0 L365.0 405.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M366.25 397.0 L363.75 397.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M366.25 405.0 L363.75 405.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="365.0" y1="405.0" x2="357.0" y2="405.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M365.0 397.0 A8 8 0 0 0 357.0 405.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-OFFICE-11" data-room="F1-CLUB-OFFICE-11" data-x="335" data-y="413" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUB-OFFICE-11 • single • estimated</title>
+      <path d="M335.0 409.0 L335.0 417.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M336.25 409.0 L333.75 409.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M336.25 417.0 L333.75 417.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="335.0" y1="409.0" x2="327.0" y2="409.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M335.0 417.0 A8 8 0 0 1 327.0 409.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CLUB-OFFICE-12" data-room="F1-CLUB-OFFICE-12" data-x="365" data-y="413" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-CLUB-OFFICE-12 • single • estimated</title>
+      <path d="M365.0 409.0 L365.0 417.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M366.25 409.0 L363.75 409.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M366.25 417.0 L363.75 417.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="365.0" y1="409.0" x2="357.0" y2="409.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M365.0 417.0 A8 8 0 0 1 357.0 409.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-NAC-WC-1" data-room="F1-NAC-WC-1" data-x="365" data-y="444.5" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-NAC-WC-1 • single • estimated</title>
+      <path d="M365.0 440.5 L365.0 448.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M366.25 440.5 L363.75 440.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M366.25 448.5 L363.75 448.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="365.0" y1="440.5" x2="357.0" y2="440.5" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M365.0 448.5 A8 8 0 0 1 357.0 440.5" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-STALL-1" data-room="F1-STALL-1" data-x="415" data-y="342" data-side="N" data-width="8" data-evidence="plan gap" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-STALL-1 • single • plan gap</title>
+      <path d="M411.0 342.0 L419.0 342.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M411.0 340.75 L411.0 343.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M419.0 340.75 L419.0 343.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="419.0" y1="342.0" x2="419.0" y2="350.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M411.0 342.0 A8 8 0 0 0 419.0 350.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-STALL-5" data-room="F1-STALL-5" data-x="421" data-y="370" data-side="N" data-width="8" data-evidence="plan gap" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-STALL-5 • single • plan gap</title>
+      <path d="M417.0 370.0 L425.0 370.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M417.0 368.75 L417.0 371.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M425.0 368.75 L425.0 371.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="425.0" y1="370.0" x2="425.0" y2="378.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M417.0 370.0 A8 8 0 0 0 425.0 378.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-STALL-2" data-room="F1-STALL-2" data-x="435" data-y="342" data-side="N" data-width="8" data-evidence="plan gap" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-STALL-2 • single • plan gap</title>
+      <path d="M431.0 342.0 L439.0 342.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M431.0 340.75 L431.0 343.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M439.0 340.75 L439.0 343.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="439.0" y1="342.0" x2="439.0" y2="350.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M431.0 342.0 A8 8 0 0 0 439.0 350.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-STALL-6" data-room="F1-STALL-6" data-x="444" data-y="370" data-side="N" data-width="8" data-evidence="plan gap" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-STALL-6 • single • plan gap</title>
+      <path d="M440.0 370.0 L448.0 370.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M440.0 368.75 L440.0 371.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M448.0 368.75 L448.0 371.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="448.0" y1="370.0" x2="448.0" y2="378.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M440.0 370.0 A8 8 0 0 0 448.0 378.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-STALL-3" data-room="F1-STALL-3" data-x="459" data-y="342" data-side="N" data-width="8" data-evidence="plan gap" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-STALL-3 • single • plan gap</title>
+      <path d="M455.0 342.0 L463.0 342.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M455.0 340.75 L455.0 343.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M463.0 340.75 L463.0 343.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="463.0" y1="342.0" x2="463.0" y2="350.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M455.0 342.0 A8 8 0 0 0 463.0 350.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-STALL-7" data-room="F1-STALL-7" data-x="466" data-y="370" data-side="N" data-width="8" data-evidence="plan gap" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-STALL-7 • single • plan gap</title>
+      <path d="M462.0 370.0 L470.0 370.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M462.0 368.75 L462.0 371.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M470.0 368.75 L470.0 371.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="470.0" y1="370.0" x2="470.0" y2="378.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M462.0 370.0 A8 8 0 0 0 470.0 378.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-STALL-4" data-room="F1-STALL-4" data-x="484" data-y="342" data-side="N" data-width="8" data-evidence="plan gap" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-STALL-4 • single • plan gap</title>
+      <path d="M480.0 342.0 L488.0 342.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M480.0 340.75 L480.0 343.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M488.0 340.75 L488.0 343.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="488.0" y1="342.0" x2="488.0" y2="350.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M480.0 342.0 A8 8 0 0 0 488.0 350.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-STALL-8" data-room="F1-STALL-8" data-x="480" data-y="370" data-side="N" data-width="8" data-evidence="plan gap" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-STALL-8 • single • plan gap</title>
+      <path d="M476.0 370.0 L484.0 370.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M476.0 368.75 L476.0 371.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M484.0 368.75 L484.0 371.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="484.0" y1="370.0" x2="484.0" y2="378.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M476.0 370.0 A8 8 0 0 0 484.0 378.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CAFETERIA-2" data-room="F1-CAFETERIA-2" data-x="402" data-y="397" data-side="W" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-CAFETERIA-2 • double • plan symbol</title>
+      <path d="M402.0 405.0 L402.0 389.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M400.75 405.0 L403.25 405.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M400.75 389.0 L403.25 389.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="402.0" y1="405.0" x2="410.0" y2="405.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M402.0 397.0 A8 8 0 0 1 410.0 405.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="402.0" y1="389.0" x2="410.0" y2="389.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M402.0 397.0 A8 8 0 0 0 410.0 389.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CAFETERIA-2-2" data-room="F1-CAFETERIA-2" data-x="402" data-y="494" data-side="W" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-CAFETERIA-2-2 • double • plan symbol</title>
+      <path d="M402.0 502.0 L402.0 486.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M400.75 502.0 L403.25 502.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M400.75 486.0 L403.25 486.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="402.0" y1="502.0" x2="410.0" y2="502.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M402.0 494.0 A8 8 0 0 1 410.0 502.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="402.0" y1="486.0" x2="410.0" y2="486.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M402.0 494.0 A8 8 0 0 0 410.0 486.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CAFETERIA-2-3" data-room="F1-CAFETERIA-2" data-x="500" data-y="397" data-side="E" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-CAFETERIA-2-3 • double • plan symbol</title>
+      <path d="M500.0 389.0 L500.0 405.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M501.25 389.0 L498.75 389.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M501.25 405.0 L498.75 405.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="500.0" y1="389.0" x2="492.0" y2="389.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M500.0 397.0 A8 8 0 0 1 492.0 389.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="500.0" y1="405.0" x2="492.0" y2="405.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M500.0 397.0 A8 8 0 0 0 492.0 405.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CAFETERIA-2-4" data-room="F1-CAFETERIA-2" data-x="500" data-y="493" data-side="E" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-CAFETERIA-2-4 • double • plan symbol</title>
+      <path d="M500.0 485.0 L500.0 501.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M501.25 485.0 L498.75 485.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M501.25 501.0 L498.75 501.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="500.0" y1="485.0" x2="492.0" y2="485.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M500.0 493.0 A8 8 0 0 1 492.0 485.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="500.0" y1="501.0" x2="492.0" y2="501.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M500.0 493.0 A8 8 0 0 0 492.0 501.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CAFETERIA-1" data-room="F1-CAFETERIA-1" data-x="537" data-y="395" data-side="W" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-CAFETERIA-1 • double • plan symbol</title>
+      <path d="M537.0 403.0 L537.0 387.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M535.75 403.0 L538.25 403.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M535.75 387.0 L538.25 387.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="537.0" y1="403.0" x2="545.0" y2="403.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M537.0 395.0 A8 8 0 0 1 545.0 403.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="537.0" y1="387.0" x2="545.0" y2="387.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M537.0 395.0 A8 8 0 0 0 545.0 387.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-CAFETERIA-1-2" data-room="F1-CAFETERIA-1" data-x="537" data-y="450" data-side="W" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-CAFETERIA-1-2 • double • plan symbol</title>
+      <path d="M537.0 458.0 L537.0 442.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M535.75 458.0 L538.25 458.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M535.75 442.0 L538.25 442.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="537.0" y1="458.0" x2="545.0" y2="458.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M537.0 450.0 A8 8 0 0 1 545.0 458.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="537.0" y1="442.0" x2="545.0" y2="442.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M537.0 450.0 A8 8 0 0 0 545.0 442.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-BASIN-ROOM" data-room="F1-BASIN-ROOM" data-x="537" data-y="493.5" data-side="W" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-BASIN-ROOM • single • estimated</title>
+      <path d="M537.0 497.5 L537.0 489.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M535.75 497.5 L538.25 497.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M535.75 489.5 L538.25 489.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="537.0" y1="497.5" x2="545.0" y2="497.5" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M537.0 489.5 A8 8 0 0 1 545.0 497.5" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-WASH" data-room="F1-WASH" data-x="596.5" data-y="518" data-side="S" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-WASH • single • estimated</title>
+      <path d="M600.5 518.0 L592.5 518.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M600.5 519.25 L600.5 516.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M592.5 519.25 L592.5 516.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="600.5" y1="518.0" x2="600.5" y2="510.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M592.5 518.0 A8 8 0 0 1 600.5 510.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-SAC-WC-1" data-room="F1-SAC-WC-1" data-x="624" data-y="461.5" data-side="W" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-SAC-WC-1 • single • estimated</title>
+      <path d="M624.0 465.5 L624.0 457.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M622.75 465.5 L625.25 465.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M622.75 457.5 L625.25 457.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="624.0" y1="465.5" x2="632.0" y2="465.5" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M624.0 457.5 A8 8 0 0 1 632.0 465.5" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-NAC-WC-2" data-room="F1-NAC-WC-2" data-x="355" data-y="748" data-side="S" data-width="8" data-evidence="lounge access" data-style="single" data-swing="assumed" data-access-via="F1-FEMALE-LOUNGE">
+      <title>DOOR-F1-NAC-WC-2 • single • lounge access</title>
+      <path d="M359.0 748.0 L351.0 748.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M359.0 749.25 L359.0 746.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M351.0 749.25 L351.0 746.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="359.0" y1="748.0" x2="359.0" y2="740.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M351.0 748.0 A8 8 0 0 1 359.0 740.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-NAC-ENTRANCE" data-room="F1-NAC-ENTRANCE" data-x="366" data-y="598" data-side="E" data-width="13" data-evidence="estimated" data-style="open" data-swing="none">
+      <title>DOOR-F1-NAC-ENTRANCE • open • estimated</title>
+      <path d="M366.0 591.5 L366.0 604.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M367.25 591.5 L364.75 591.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M367.25 604.5 L364.75 604.5" stroke="#18344a" stroke-width="1" fill="none" />
+    </g>
+    <g id="DOOR-F1-SAC-WC-2" data-room="F1-SAC-WC-2" data-x="635" data-y="748" data-side="S" data-width="8" data-evidence="lounge access" data-style="single" data-swing="assumed" data-access-via="F1-MALE-LOUNGE">
+      <title>DOOR-F1-SAC-WC-2 • single • lounge access</title>
+      <path d="M639.0 748.0 L631.0 748.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M639.0 749.25 L639.0 746.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M631.0 749.25 L631.0 746.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="639.0" y1="748.0" x2="639.0" y2="740.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M631.0 748.0 A8 8 0 0 1 639.0 740.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-SAC-ENTRANCE" data-room="F1-SAC-ENTRANCE" data-x="624" data-y="598" data-side="W" data-width="13" data-evidence="estimated" data-style="open" data-swing="none">
+      <title>DOOR-F1-SAC-ENTRANCE • open • estimated</title>
+      <path d="M624.0 604.5 L624.0 591.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M622.75 604.5 L625.25 604.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M622.75 591.5 L625.25 591.5" stroke="#18344a" stroke-width="1" fill="none" />
+    </g>
+    <g id="DOOR-F1-FEMALE-LOUNGE" data-room="F1-FEMALE-LOUNGE" data-x="404" data-y="756" data-side="NE" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-FEMALE-LOUNGE • double • plan symbol</title>
+      <path d="M399.5624 749.3436 L408.4376 762.6564" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M400.6025 748.6502 L398.5223 750.037" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M409.4777 761.963 L407.3975 763.3498" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="399.5624" y1="749.3436" x2="392.906" y2="753.7812" stroke="#087970" stroke-width="1.15" />
+      <path d="M404.0 756.0 A8 8 0 0 1 392.906 753.7812" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="408.4376" y1="762.6564" x2="401.7812" y2="767.094" stroke="#087970" stroke-width="1.15" />
+      <path d="M404.0 756.0 A8 8 0 0 0 401.7812 767.094" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-MALE-LOUNGE" data-room="F1-MALE-LOUNGE" data-x="587" data-y="756" data-side="NW" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-MALE-LOUNGE • double • plan symbol</title>
+      <path d="M582.5624 762.6564 L591.4376 749.3436" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M581.5223 761.963 L583.6025 763.3498" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M590.3975 748.6502 L592.4777 750.037" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="582.5624" y1="762.6564" x2="589.2188" y2="767.094" stroke="#087970" stroke-width="1.15" />
+      <path d="M587.0 756.0 A8 8 0 0 1 589.2188 767.094" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="591.4376" y1="749.3436" x2="598.094" y2="753.7812" stroke="#087970" stroke-width="1.15" />
+      <path d="M587.0 756.0 A8 8 0 0 0 598.094 753.7812" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-ADMIN" data-room="F1-ADMIN" data-x="440" data-y="866" data-side="N" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-ADMIN • double • plan symbol</title>
+      <path d="M432.0 866.0 L448.0 866.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M432.0 864.75 L432.0 867.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M448.0 864.75 L448.0 867.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="432.0" y1="866.0" x2="432.0" y2="874.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M440.0 866.0 A8 8 0 0 1 432.0 874.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="448.0" y1="866.0" x2="448.0" y2="874.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M440.0 866.0 A8 8 0 0 0 448.0 874.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-ADMIN-2" data-room="F1-ADMIN" data-x="550" data-y="866" data-side="N" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-ADMIN-2 • double • plan symbol</title>
+      <path d="M542.0 866.0 L558.0 866.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M542.0 864.75 L542.0 867.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M558.0 864.75 L558.0 867.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="542.0" y1="866.0" x2="542.0" y2="874.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M550.0 866.0 A8 8 0 0 1 542.0 874.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="558.0" y1="866.0" x2="558.0" y2="874.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M550.0 866.0 A8 8 0 0 0 558.0 874.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-PRAYER-NAC" data-room="F1-PRAYER-NAC" data-x="377" data-y="866" data-side="N" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed" data-access-via="F1-FEMALE-LOUNGE">
+      <title>DOOR-F1-PRAYER-NAC • double • plan symbol</title>
+      <path d="M369.0 866.0 L385.0 866.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M369.0 864.75 L369.0 867.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M385.0 864.75 L385.0 867.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="369.0" y1="866.0" x2="369.0" y2="874.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M377.0 866.0 A8 8 0 0 1 369.0 874.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="385.0" y1="866.0" x2="385.0" y2="874.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M377.0 866.0 A8 8 0 0 0 385.0 874.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-PRAYER-SAC" data-room="F1-PRAYER-SAC" data-x="615" data-y="866" data-side="N" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed" data-access-via="F1-MALE-LOUNGE">
+      <title>DOOR-F1-PRAYER-SAC • double • plan symbol</title>
+      <path d="M607.0 866.0 L623.0 866.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M607.0 864.75 L607.0 867.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M623.0 864.75 L623.0 867.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="607.0" y1="866.0" x2="607.0" y2="874.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M615.0 866.0 A8 8 0 0 1 607.0 874.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="623.0" y1="866.0" x2="623.0" y2="874.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M615.0 866.0 A8 8 0 0 0 623.0 874.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-SECURITY" data-room="F1-SECURITY" data-x="561" data-y="888.0" data-side="W" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-SECURITY • single • estimated</title>
+      <path d="M561.0 892.0 L561.0 884.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M559.75 892.0 L562.25 892.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M559.75 884.0 L562.25 884.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="561.0" y1="892.0" x2="569.0" y2="892.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M561.0 884.0 A8 8 0 0 1 569.0 892.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-INFO-DESK" data-room="F1-INFO-DESK" data-x="488" data-y="916" data-side="S" data-width="13" data-evidence="estimated" data-style="open" data-swing="none">
+      <title>DOOR-F1-INFO-DESK • open • estimated</title>
+      <path d="M494.5 916.0 L481.5 916.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M494.5 917.25 L494.5 914.75" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M481.5 917.25 L481.5 914.75" stroke="#18344a" stroke-width="1" fill="none" />
+    </g>
+    <g id="DOOR-F1-ADMIN-WEST" data-room="F1-ADMIN-WEST" data-x="390" data-y="941.5" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-ADMIN-WEST • single • estimated</title>
+      <path d="M390.0 937.5 L390.0 945.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M391.25 937.5 L388.75 937.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M391.25 945.5 L388.75 945.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="390.0" y1="937.5" x2="382.0" y2="937.5" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M390.0 945.5 A8 8 0 0 1 382.0 937.5" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-ADMIN-EAST" data-room="F1-ADMIN-EAST" data-x="596" data-y="946.5" data-side="W" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-ADMIN-EAST • single • estimated</title>
+      <path d="M596.0 950.5 L596.0 942.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M594.75 950.5 L597.25 950.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M594.75 942.5 L597.25 942.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="596.0" y1="950.5" x2="604.0" y2="950.5" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M596.0 942.5 A8 8 0 0 1 604.0 950.5" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-ADMIN-WC-NAC" data-room="F1-ADMIN-WC-NAC" data-x="412" data-y="982.0" data-side="E" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-ADMIN-WC-NAC • single • estimated</title>
+      <path d="M412.0 978.0 L412.0 986.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M413.25 978.0 L410.75 978.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M413.25 986.0 L410.75 986.0" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="412.0" y1="978.0" x2="404.0" y2="978.0" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M412.0 986.0 A8 8 0 0 1 404.0 978.0" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-ADMIN-WC-SAC" data-room="F1-ADMIN-WC-SAC" data-x="580" data-y="982.5" data-side="W" data-width="8" data-evidence="estimated" data-style="single" data-swing="assumed">
+      <title>DOOR-F1-ADMIN-WC-SAC • single • estimated</title>
+      <path d="M580.0 986.5 L580.0 978.5" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M578.75 986.5 L581.25 986.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M578.75 978.5 L581.25 978.5" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="580.0" y1="986.5" x2="588.0" y2="986.5" stroke="#ac461a" stroke-width="1.15" />
+      <path d="M580.0 978.5 A8 8 0 0 1 588.0 986.5" fill="none" stroke="#ac461a" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-MAIN-ENTRANCE" data-room="F1-MAIN-ENTRANCE" data-x="495" data-y="1020" data-side="N" data-width="16" data-evidence="plan symbol" data-style="double" data-swing="assumed">
+      <title>DOOR-F1-MAIN-ENTRANCE • double • plan symbol</title>
+      <path d="M487.0 1020.0 L503.0 1020.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M487.0 1018.75 L487.0 1021.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M503.0 1018.75 L503.0 1021.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <line x1="487.0" y1="1020.0" x2="487.0" y2="1028.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M495.0 1020.0 A8 8 0 0 1 487.0 1028.0" fill="none" stroke="#087970" stroke-width="0.85" />
+      <line x1="503.0" y1="1020.0" x2="503.0" y2="1028.0" stroke="#087970" stroke-width="1.15" />
+      <path d="M495.0 1020.0 A8 8 0 0 0 503.0 1028.0" fill="none" stroke="#087970" stroke-width="0.85" />
+    </g>
+    <g id="DOOR-F1-PLAZA-STAIR-NAC" data-room="F1-PLAZA-STAIR-NAC" data-x="438.0" data-y="581" data-side="N" data-width="13" data-evidence="estimated" data-style="open" data-swing="none">
+      <title>DOOR-F1-PLAZA-STAIR-NAC • open • estimated</title>
+      <path d="M431.5 581.0 L444.5 581.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M431.5 579.75 L431.5 582.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M444.5 579.75 L444.5 582.25" stroke="#18344a" stroke-width="1" fill="none" />
+    </g>
+    <g id="DOOR-F1-PLAZA-STAIR-SAC" data-room="F1-PLAZA-STAIR-SAC" data-x="550.0" data-y="581" data-side="N" data-width="13" data-evidence="estimated" data-style="open" data-swing="none">
+      <title>DOOR-F1-PLAZA-STAIR-SAC • open • estimated</title>
+      <path d="M543.5 581.0 L556.5 581.0" stroke="white" stroke-width="2.4" fill="none" />
+      <path d="M543.5 579.75 L543.5 582.25" stroke="#18344a" stroke-width="1" fill="none" />
+      <path d="M556.5 579.75 L556.5 582.25" stroke="#18344a" stroke-width="1" fill="none" />
+    </g>
+  </g>
+  <g id="layer-gates">
+    <g id="F1-ADMIN-DOOR-1" data-x="440" data-y="866" data-kind="entry">
+      <path d="M431 863 L449 863" stroke="#087970" stroke-width="1.6" fill="none" />
+    </g>
+    <g id="F1-ADMIN-DOOR-2" data-x="550" data-y="866" data-kind="entry">
+      <path d="M541 863 L559 863" stroke="#087970" stroke-width="1.6" fill="none" />
+    </g>
+    <circle id="F1-GATE-8-ENTRY" cx="149" cy="197" r="1.1" fill="#087970" data-x="149" data-y="197" />
+  </g>
+  <g id="layer-labels" pointer-events="none">
+    <text x="495" y="26.63" font-family="DejaVu Sans" font-size="11" font-weight="600" text-anchor="middle" fill="#087970" transform="rotate(0 495 23)">N O R T H   S O U T H   U N I V E R S I T Y</text>
+    <text x="495" y="55.93" font-family="DejaVu Sans" font-size="21" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 495 49)">01   /   Ground floor</text>
+    <text x="256" y="455.59" font-family="DejaVu Sans" font-size="23" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 256 448)">NAC</text>
+    <text x="737" y="455.59" font-family="DejaVu Sans" font-size="23" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 737 448)">SAC</text>
+    <text x="256" y="473.63" font-family="DejaVu Sans" font-size="11" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 256 470)">Left wing</text>
+    <text x="737" y="473.63" font-family="DejaVu Sans" font-size="11" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 737 470)">Right wing</text>
+    <text x="337.5" y="476.041" font-family="DejaVu Sans" font-size="7.7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 337.5 473.5)">Lift 1A</text>
+    <text x="337.5" y="491.041" font-family="DejaVu Sans" font-size="7.7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 337.5 488.5)">Lift 1B</text>
+    <text x="337.5" y="506.074" font-family="DejaVu Sans" font-size="7.8" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 337.5 503.5)">Stair 1</text>
+    <text x="337.5" y="648.074" font-family="DejaVu Sans" font-size="7.8" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 337.5 645.5)">Stair 2</text>
+    <text x="337.5" y="663.041" font-family="DejaVu Sans" font-size="7.7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 337.5 660.5)">Lift 2A</text>
+    <text x="337.5" y="678.041" font-family="DejaVu Sans" font-size="7.7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 337.5 675.5)">Lift 2B</text>
+    <text x="652.5" y="494.041" font-family="DejaVu Sans" font-size="7.7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 652.5 491.5)">Lift 1A</text>
+    <text x="652.5" y="509.041" font-family="DejaVu Sans" font-size="7.7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 652.5 506.5)">Lift 1B</text>
+    <text x="652.5" y="524.074" font-family="DejaVu Sans" font-size="7.8" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 652.5 521.5)">Stair 1</text>
+    <text x="652.5" y="668.074" font-family="DejaVu Sans" font-size="7.8" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 652.5 665.5)">Stair 2</text>
+    <text x="652.5" y="683.041" font-family="DejaVu Sans" font-size="7.7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 652.5 680.5)">Lift 2A</text>
+    <text x="652.5" y="698.041" font-family="DejaVu Sans" font-size="7.7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 652.5 695.5)">Lift 2B</text>
+    <text x="494" y="1148.63" font-family="DejaVu Sans" font-size="11" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 494 1145)">Door survey   /   Teal arcs mark visible gaps or symbols. Brown arcs show estimated openings.</text>
+    <text x="494" y="1171.63" font-family="DejaVu Sans" font-size="11" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 494 1168)">Swing directions require confirmation. Parallel lines indicate sliding lift doors.</text>
+    <text x="227.0" y="105.8" font-family="DejaVu Sans" font-size="10" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 227.0 102.5)">Bookstore</text>
+    <text x="295.5" y="105.14" font-family="DejaVu Sans" font-size="8" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 295.5 102.5)">Pharmacy</text>
+    <text x="249.0" y="183.62" font-family="DejaVu Sans" font-size="14" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 249.0 179.0)">Exhibition</text>
+    <text x="135.5" y="199.31" font-family="DejaVu Sans" font-size="7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(90 135.5 197.0)">Gate 8</text>
+    <text x="332.5" y="184.97" font-family="DejaVu Sans" font-size="9" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(-90 332.5 182.0)">Clubs</text>
+    <text x="277.0" y="283.64" font-family="DejaVu Sans" font-size="8" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 277.0 281.0)">Exhibition wing</text>
+    <text x="416.5" y="161.5" font-family="DejaVu Sans" font-size="12" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 416.5 164.5)">Gym</text>
+    <text x="416.5" y="175.42" font-family="DejaVu Sans" font-size="12" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 416.5 164.5)">4.65 m below</text>
+    <text x="571.5" y="102.46" font-family="DejaVu Sans" font-size="12" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 571.5 98.5)">Library building</text>
+    <text x="537.5" y="193.13" font-family="DejaVu Sans" font-size="11" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 537.5 189.5)">Health club</text>
+    <text x="627.5" y="187.0" font-family="DejaVu Sans" font-size="10" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 627.5 189.5)">Sports</text>
+    <text x="627.5" y="198.6" font-family="DejaVu Sans" font-size="10" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 627.5 189.5)">facilities</text>
+    <text x="382.0" y="283.47" font-family="DejaVu Sans" font-size="9" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 382.0 280.5)">WC</text>
+    <text x="415.5" y="283.47" font-family="DejaVu Sans" font-size="9" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 415.5 280.5)">Pool</text>
+    <text x="451.0" y="283.47" font-family="DejaVu Sans" font-size="9" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 451.0 280.5)">Clubs</text>
+    <text x="498.0" y="283.47" font-family="DejaVu Sans" font-size="9" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 498.0 280.5)">WC</text>
+    <text x="605.0" y="283.47" font-family="DejaVu Sans" font-size="9" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 605.0 280.5)">Services</text>
+    <text x="321.5" y="334.848" font-family="DejaVu Sans" font-size="5.6" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 321.5 333.0)">1</text>
+    <text x="351.5" y="334.848" font-family="DejaVu Sans" font-size="5.6" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 351.5 333.0)">2</text>
+    <text x="321.5" y="354.348" font-family="DejaVu Sans" font-size="5.6" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 321.5 352.5)">3</text>
+    <text x="351.5" y="354.348" font-family="DejaVu Sans" font-size="5.6" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 351.5 352.5)">4</text>
+    <text x="321.5" y="365.848" font-family="DejaVu Sans" font-size="5.6" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 321.5 364.0)">5</text>
+    <text x="351.5" y="365.848" font-family="DejaVu Sans" font-size="5.6" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 351.5 364.0)">6</text>
+    <text x="321.5" y="386.848" font-family="DejaVu Sans" font-size="5.6" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 321.5 385.0)">7</text>
+    <text x="351.5" y="382.848" font-family="DejaVu Sans" font-size="5.6" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 351.5 381.0)">8</text>
+    <text x="321.5" y="399.348" font-family="DejaVu Sans" font-size="5.6" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 321.5 397.5)">9</text>
+    <text x="351.5" y="399.348" font-family="DejaVu Sans" font-size="5.6" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 351.5 397.5)">10</text>
+    <text x="321.5" y="418.848" font-family="DejaVu Sans" font-size="5.6" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 321.5 417.0)">11</text>
+    <text x="351.5" y="418.848" font-family="DejaVu Sans" font-size="5.6" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 351.5 417.0)">12</text>
+    <text x="269" y="388.3" font-family="DejaVu Sans" font-size="10" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 269 385)">Club offices</text>
+    <text x="340.0" y="447.8" font-family="DejaVu Sans" font-size="10" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 340.0 444.5)">WC</text>
+    <text x="414.0" y="356.31" font-family="DejaVu Sans" font-size="7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 414.0 354.0)">1</text>
+    <text x="414.0" y="384.31" font-family="DejaVu Sans" font-size="7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 414.0 382.0)">5</text>
+    <text x="438.0" y="356.31" font-family="DejaVu Sans" font-size="7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 438.0 354.0)">2</text>
+    <text x="438.0" y="384.31" font-family="DejaVu Sans" font-size="7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 438.0 382.0)">6</text>
+    <text x="462.0" y="356.31" font-family="DejaVu Sans" font-size="7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 462.0 354.0)">3</text>
+    <text x="462.0" y="384.31" font-family="DejaVu Sans" font-size="7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 462.0 382.0)">7</text>
+    <text x="486.0" y="356.31" font-family="DejaVu Sans" font-size="7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 486.0 354.0)">4</text>
+    <text x="486.0" y="384.31" font-family="DejaVu Sans" font-size="7" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 486.0 382.0)">8</text>
+    <text x="451.0" y="457.13" font-family="DejaVu Sans" font-size="11" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 451.0 453.5)">Cafeteria 2</text>
+    <text x="605.0" y="407.29" font-family="DejaVu Sans" font-size="13" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 605.0 403.0)">Cafeteria 1</text>
+    <text x="560.0" y="496.47" font-family="DejaVu Sans" font-size="9" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 560.0 493.5)">Basin</text>
+    <text x="596.5" y="496.14" font-family="DejaVu Sans" font-size="8" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 596.5 493.5)">Wash</text>
+    <text x="649.5" y="464.8" font-family="DejaVu Sans" font-size="10" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 649.5 461.5)">WC</text>
+    <text x="340.5" y="713.65" font-family="DejaVu Sans" font-size="7.4" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 340.5 715.5)">Female</text>
+    <text x="340.5" y="722.234" font-family="DejaVu Sans" font-size="7.4" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 340.5 715.5)">Washroom</text>
+    <text x="340.5" y="578.13" font-family="DejaVu Sans" font-size="11" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(-90 340.5 574.5)">NAC entry</text>
+    <text x="649.5" y="723.65" font-family="DejaVu Sans" font-size="7.4" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 649.5 725.5)">Male</text>
+    <text x="649.5" y="732.234" font-family="DejaVu Sans" font-size="7.4" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 649.5 725.5)">Washroom</text>
+    <text x="649.5" y="597.13" font-family="DejaVu Sans" font-size="11" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(-90 649.5 593.5)">SAC entry</text>
+    <text x="494" y="622.97" font-family="DejaVu Sans" font-size="9" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 494 620)">Up to plaza  /  2</text>
+    <text x="494" y="649.75" font-family="DejaVu Sans" font-size="13" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 494 653)">Central plaza</text>
+    <text x="494" y="664.83" font-family="DejaVu Sans" font-size="13" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 494 653)">Assembly area</text>
+    <text x="366" y="816.0" font-family="DejaVu Sans" font-size="12" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 366 819)">Female</text>
+    <text x="366" y="829.92" font-family="DejaVu Sans" font-size="12" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 366 819)">lounge</text>
+    <text x="624" y="816.0" font-family="DejaVu Sans" font-size="12" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 624 819)">Male</text>
+    <text x="624" y="829.92" font-family="DejaVu Sans" font-size="12" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 624 819)">lounge</text>
+    <text x="354.0" y="890.97" font-family="DejaVu Sans" font-size="9" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 354.0 888.0)">Prayer hall</text>
+    <text x="630.5" y="891.3" font-family="DejaVu Sans" font-size="10" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 630.5 888.0)">Prayer hall</text>
+    <text x="577.0" y="890.64" font-family="DejaVu Sans" font-size="8" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(-90 577.0 888.0)">Security</text>
+    <text x="485.0" y="905.3" font-family="DejaVu Sans" font-size="10" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 485.0 902.0)">Information desk</text>
+    <text x="375.5" y="944.14" font-family="DejaVu Sans" font-size="8" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(-90 375.5 941.5)">Admin</text>
+    <text x="613.5" y="959.14" font-family="DejaVu Sans" font-size="8" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 613.5 956.5)">Admin</text>
+    <text x="386.5" y="985.3" font-family="DejaVu Sans" font-size="10" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 386.5 982.0)">WC</text>
+    <text x="605.5" y="985.8" font-family="DejaVu Sans" font-size="10" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 605.5 982.5)">WC</text>
+    <text x="494" y="963.29" font-family="DejaVu Sans" font-size="13" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 494 959)">Administration</text>
+    <text x="495.0" y="1042.63" font-family="DejaVu Sans" font-size="11" font-weight="600" text-anchor="middle" fill="#18344a" transform="rotate(0 495.0 1039.0)">Main entrance</text>
+    <path d="M427 584.0 L449 584.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M427 587.0 L449 587.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M427 590.0 L449 590.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M427 593.0 L449 593.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M427 596.0 L449 596.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M427 599.0 L449 599.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M427 602.0 L449 602.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M438.0 600.68 L438.0 584" stroke="#18344a" stroke-width="1.3" fill="none" />
+    <path d="M438.0 584 L435.0 588" stroke="#18344a" stroke-width="1.3" fill="none" />
+    <path d="M438.0 584 L441.0 588" stroke="#18344a" stroke-width="1.3" fill="none" />
+    <path d="M539 584.0 L561 584.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M539 587.0 L561 587.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M539 590.0 L561 590.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M539 593.0 L561 593.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M539 596.0 L561 596.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M539 599.0 L561 599.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M539 602.0 L561 602.0" stroke="#ad7143" stroke-width="0.65" fill="none" />
+    <path d="M550.0 600.68 L550.0 584" stroke="#18344a" stroke-width="1.3" fill="none" />
+    <path d="M550.0 584 L547.0 588" stroke="#18344a" stroke-width="1.3" fill="none" />
+    <path d="M550.0 584 L553.0 588" stroke="#18344a" stroke-width="1.3" fill="none" />
+  </g>
+</svg>

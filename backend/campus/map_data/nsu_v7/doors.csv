@@ -1,0 +1,184 @@
+floor,id,destination,x,y,side,style,evidence,swing
+1,DOOR-F1-NAC-LIFT-1A,F1-NAC-LIFT-1A,366,473.5,E,sliding,estimated,none
+1,DOOR-F1-NAC-LIFT-1B,F1-NAC-LIFT-1B,366,488.5,E,sliding,estimated,none
+1,DOOR-F1-NAC-STAIR-1,F1-NAC-STAIR-1,366,503.5,E,single,estimated,assumed
+1,DOOR-F1-NAC-STAIR-2,F1-NAC-STAIR-2,366,645.5,E,single,estimated,assumed
+1,DOOR-F1-NAC-LIFT-2A,F1-NAC-LIFT-2A,366,660.5,E,sliding,estimated,none
+1,DOOR-F1-NAC-LIFT-2B,F1-NAC-LIFT-2B,366,675.5,E,sliding,estimated,none
+1,DOOR-F1-SAC-LIFT-1A,F1-SAC-LIFT-1A,624,491.5,W,sliding,estimated,none
+1,DOOR-F1-SAC-LIFT-1B,F1-SAC-LIFT-1B,624,506.5,W,sliding,estimated,none
+1,DOOR-F1-SAC-STAIR-1,F1-SAC-STAIR-1,624,521.5,W,single,estimated,assumed
+1,DOOR-F1-SAC-STAIR-2,F1-SAC-STAIR-2,624,665.5,W,single,estimated,assumed
+1,DOOR-F1-SAC-LIFT-2A,F1-SAC-LIFT-2A,624,680.5,W,sliding,estimated,none
+1,DOOR-F1-SAC-LIFT-2B,F1-SAC-LIFT-2B,624,695.5,W,sliding,estimated,none
+1,DOOR-F1-BOOKSTORE,F1-BOOKSTORE,227.0,80,N,single,estimated,assumed
+1,DOOR-F1-PHARMACY,F1-PHARMACY,295.5,80,N,single,estimated,assumed
+1,DOOR-F1-EXHIBITION,F1-EXHIBITION,181,197,W,double,plan symbol,assumed
+1,DOOR-F1-EXHIBITION-2,F1-EXHIBITION,226,233,S,double,plan symbol,assumed
+1,DOOR-F1-GATE-8,F1-GATE-8,149,197.0,E,single,estimated,assumed
+1,DOOR-F1-CLUBS,F1-CLUBS,347,182.0,E,single,estimated,assumed
+1,DOOR-F1-EXHIBITION-SERVICES,F1-EXHIBITION-SERVICES,277.0,300,S,single,estimated,assumed
+1,DOOR-F1-GYM,F1-GYM,470,194,E,open,estimated,none
+1,DOOR-F1-LIBRARY,F1-LIBRARY,482,123,S,double,estimated,assumed
+1,DOOR-F1-HEALTH-CLUB,F1-HEALTH-CLUB,501,249,S,single,plan symbol,assumed
+1,DOOR-F1-SPORTS-SERVICES,F1-SPORTS-SERVICES,627.5,249,S,single,estimated,assumed
+1,DOOR-F1-WC-NORTH-1,F1-WC-NORTH-1,382.0,301,S,single,estimated,assumed
+1,DOOR-F1-POOL-TABLE,F1-POOL-TABLE,415.5,301,S,single,estimated,assumed
+1,DOOR-F1-CLUB-ROOMS,F1-CLUB-ROOMS,451.0,301,S,single,estimated,assumed
+1,DOOR-F1-WC-NORTH-2,F1-WC-NORTH-2,498.0,301,S,single,estimated,assumed
+1,DOOR-F1-NORTH-SERVICES,F1-NORTH-SERVICES,605.0,301,S,single,estimated,assumed
+1,DOOR-F1-CLUB-OFFICE-01,F1-CLUB-OFFICE-01,335,337,E,single,estimated,assumed
+1,DOOR-F1-CLUB-OFFICE-02,F1-CLUB-OFFICE-02,365,337,E,single,estimated,assumed
+1,DOOR-F1-CLUB-OFFICE-03,F1-CLUB-OFFICE-03,335,349,E,single,estimated,assumed
+1,DOOR-F1-CLUB-OFFICE-04,F1-CLUB-OFFICE-04,365,349,E,single,estimated,assumed
+1,DOOR-F1-CLUB-OFFICE-05,F1-CLUB-OFFICE-05,335,368,E,single,estimated,assumed
+1,DOOR-F1-CLUB-OFFICE-06,F1-CLUB-OFFICE-06,365,368,E,single,estimated,assumed
+1,DOOR-F1-CLUB-OFFICE-07,F1-CLUB-OFFICE-07,335,380,E,single,estimated,assumed
+1,DOOR-F1-CLUB-OFFICE-08,F1-CLUB-OFFICE-08,365,383.0,E,double,estimated,assumed
+1,DOOR-F1-CLUB-OFFICE-09,F1-CLUB-OFFICE-09,335,401,E,single,estimated,assumed
+1,DOOR-F1-CLUB-OFFICE-10,F1-CLUB-OFFICE-10,365,401,E,single,estimated,assumed
+1,DOOR-F1-CLUB-OFFICE-11,F1-CLUB-OFFICE-11,335,413,E,single,estimated,assumed
+1,DOOR-F1-CLUB-OFFICE-12,F1-CLUB-OFFICE-12,365,413,E,single,estimated,assumed
+1,DOOR-F1-NAC-WC-1,F1-NAC-WC-1,365,444.5,E,single,estimated,assumed
+1,DOOR-F1-STALL-1,F1-STALL-1,415,342,N,single,plan gap,assumed
+1,DOOR-F1-STALL-5,F1-STALL-5,421,370,N,single,plan gap,assumed
+1,DOOR-F1-STALL-2,F1-STALL-2,435,342,N,single,plan gap,assumed
+1,DOOR-F1-STALL-6,F1-STALL-6,444,370,N,single,plan gap,assumed
+1,DOOR-F1-STALL-3,F1-STALL-3,459,342,N,single,plan gap,assumed
+1,DOOR-F1-STALL-7,F1-STALL-7,466,370,N,single,plan gap,assumed
+1,DOOR-F1-STALL-4,F1-STALL-4,484,342,N,single,plan gap,assumed
+1,DOOR-F1-STALL-8,F1-STALL-8,480,370,N,single,plan gap,assumed
+1,DOOR-F1-CAFETERIA-2,F1-CAFETERIA-2,402,397,W,double,plan symbol,assumed
+1,DOOR-F1-CAFETERIA-2-2,F1-CAFETERIA-2,402,494,W,double,plan symbol,assumed
+1,DOOR-F1-CAFETERIA-2-3,F1-CAFETERIA-2,500,397,E,double,plan symbol,assumed
+1,DOOR-F1-CAFETERIA-2-4,F1-CAFETERIA-2,500,493,E,double,plan symbol,assumed
+1,DOOR-F1-CAFETERIA-1,F1-CAFETERIA-1,537,395,W,double,plan symbol,assumed
+1,DOOR-F1-CAFETERIA-1-2,F1-CAFETERIA-1,537,450,W,double,plan symbol,assumed
+1,DOOR-F1-BASIN-ROOM,F1-BASIN-ROOM,537,493.5,W,single,estimated,assumed
+1,DOOR-F1-WASH,F1-WASH,596.5,518,S,single,estimated,assumed
+1,DOOR-F1-SAC-WC-1,F1-SAC-WC-1,624,461.5,W,single,estimated,assumed
+1,DOOR-F1-NAC-WC-2,F1-NAC-WC-2,355,748,S,single,lounge access,assumed
+1,DOOR-F1-NAC-ENTRANCE,F1-NAC-ENTRANCE,366,598,E,open,estimated,none
+1,DOOR-F1-SAC-WC-2,F1-SAC-WC-2,635,748,S,single,lounge access,assumed
+1,DOOR-F1-SAC-ENTRANCE,F1-SAC-ENTRANCE,624,598,W,open,estimated,none
+1,DOOR-F1-FEMALE-LOUNGE,F1-FEMALE-LOUNGE,404,756,NE,double,plan symbol,assumed
+1,DOOR-F1-MALE-LOUNGE,F1-MALE-LOUNGE,587,756,NW,double,plan symbol,assumed
+1,DOOR-F1-ADMIN,F1-ADMIN,440,866,N,double,plan symbol,assumed
+1,DOOR-F1-ADMIN-2,F1-ADMIN,550,866,N,double,plan symbol,assumed
+1,DOOR-F1-PRAYER-NAC,F1-PRAYER-NAC,377,866,N,double,plan symbol,assumed
+1,DOOR-F1-PRAYER-SAC,F1-PRAYER-SAC,615,866,N,double,plan symbol,assumed
+1,DOOR-F1-SECURITY,F1-SECURITY,561,888.0,W,single,estimated,assumed
+1,DOOR-F1-INFO-DESK,F1-INFO-DESK,488,916,S,open,estimated,none
+1,DOOR-F1-ADMIN-WEST,F1-ADMIN-WEST,390,941.5,E,single,estimated,assumed
+1,DOOR-F1-ADMIN-EAST,F1-ADMIN-EAST,596,946.5,W,single,estimated,assumed
+1,DOOR-F1-ADMIN-WC-NAC,F1-ADMIN-WC-NAC,412,982.0,E,single,estimated,assumed
+1,DOOR-F1-ADMIN-WC-SAC,F1-ADMIN-WC-SAC,580,982.5,W,single,estimated,assumed
+1,DOOR-F1-MAIN-ENTRANCE,F1-MAIN-ENTRANCE,495,1020,N,double,plan symbol,assumed
+1,DOOR-F1-PLAZA-STAIR-NAC,F1-PLAZA-STAIR-NAC,438.0,581,N,open,estimated,none
+1,DOOR-F1-PLAZA-STAIR-SAC,F1-PLAZA-STAIR-SAC,550.0,581,N,open,estimated,none
+2,DOOR-F2-NAC-LIFT-1A,F2-NAC-LIFT-1A,366,473.5,E,sliding,estimated,none
+2,DOOR-F2-NAC-LIFT-1B,F2-NAC-LIFT-1B,366,488.5,E,sliding,estimated,none
+2,DOOR-F2-NAC-STAIR-1,F2-NAC-STAIR-1,366,503.5,E,single,estimated,assumed
+2,DOOR-F2-NAC-STAIR-2,F2-NAC-STAIR-2,366,645.5,E,single,estimated,assumed
+2,DOOR-F2-NAC-LIFT-2A,F2-NAC-LIFT-2A,366,660.5,E,sliding,estimated,none
+2,DOOR-F2-NAC-LIFT-2B,F2-NAC-LIFT-2B,366,675.5,E,sliding,estimated,none
+2,DOOR-F2-SAC-LIFT-1A,F2-SAC-LIFT-1A,624,491.5,W,sliding,estimated,none
+2,DOOR-F2-SAC-LIFT-1B,F2-SAC-LIFT-1B,624,506.5,W,sliding,estimated,none
+2,DOOR-F2-SAC-STAIR-1,F2-SAC-STAIR-1,624,521.5,W,single,estimated,assumed
+2,DOOR-F2-SAC-STAIR-2,F2-SAC-STAIR-2,624,665.5,W,single,estimated,assumed
+2,DOOR-F2-SAC-LIFT-2A,F2-SAC-LIFT-2A,624,680.5,W,sliding,estimated,none
+2,DOOR-F2-SAC-LIFT-2B,F2-SAC-LIFT-2B,624,695.5,W,sliding,estimated,none
+2,DOOR-F2-ADMIN,F2-ADMIN,384,866,N,double,estimated,assumed
+2,DOOR-F2-ADMIN-2,F2-ADMIN,605,866,N,double,estimated,assumed
+2,DOOR-F2-SAC-201,F2-SAC-201,545,396,S,single,estimated,assumed
+2,DOOR-F2-SAC-202,F2-SAC-202,589,396,S,single,estimated,assumed
+2,DOOR-F2-SAC-203,F2-SAC-203,624,414,W,single,estimated,assumed
+2,DOOR-F2-SAC-WC-1,F2-SAC-WC-1,624,429,W,single,estimated,assumed
+2,DOOR-F2-NAC-WC-1,F2-NAC-WC-1,366,397,E,single,estimated,assumed
+2,DOOR-F2-AUDITORIUM-2,F2-AUDITORIUM-2,453,284,E,gallery,photo,none
+2,DOOR-F2-AUDITORIUM-1,F2-AUDITORIUM-1,537,284,W,gallery,photo,none
+2,DOOR-F2-STUDENT-AFFAIRS,F2-STUDENT-AFFAIRS,380,182,S,double,estimated,assumed
+2,DOOR-F2-LIBRARY,F2-LIBRARY,607,182,S,double,estimated,assumed
+2,DOOR-F2-NAC-GROUND-STAIR,F2-NAC-GROUND-STAIR,340,240,N,open,estimated,none
+2,DOOR-F2-NAC-211,F2-NAC-211,376,390,S,double,estimated,assumed
+2,DOOR-F2-NAC-201,F2-NAC-201,402,397,W,single,estimated,assumed
+2,DOOR-F2-NAC-213,F2-NAC-213,366,550,E,single,estimated,assumed
+2,DOOR-F2-NAC-214,F2-NAC-214,366,690.0,E,single,estimated,assumed
+2,DOOR-F2-NAC-215,F2-NAC-215,366,741.667,E,single,estimated,assumed
+2,DOOR-F2-NAC-216,F2-NAC-216,366,793.333,E,single,estimated,assumed
+2,DOOR-F2-NAC-202,F2-NAC-202,413,500.0,W,single,estimated,assumed
+2,DOOR-F2-NAC-203,F2-NAC-203,413,538.333,W,single,estimated,assumed
+2,DOOR-F2-NAC-204,F2-NAC-204,413,576.667,W,single,estimated,assumed
+2,DOOR-F2-NAC-205,F2-NAC-205,413,615.0,W,single,estimated,assumed
+2,DOOR-F2-NAC-206,F2-NAC-206,413,653.333,W,single,estimated,assumed
+2,DOOR-F2-NAC-207,F2-NAC-207,413,691.667,W,single,estimated,assumed
+2,DOOR-F2-NAC-208,F2-NAC-208,413,730.0,W,single,estimated,assumed
+2,DOOR-F2-NAC-209,F2-NAC-209,413,768.333,W,single,estimated,assumed
+2,DOOR-F2-NAC-210,F2-NAC-210,413,806.667,W,single,estimated,assumed
+2,DOOR-F2-SAC-204,F2-SAC-204,588,437,E,single,estimated,assumed
+2,DOOR-F2-SAC-205,F2-SAC-205,577,500.0,E,single,estimated,assumed
+2,DOOR-F2-SAC-206,F2-SAC-206,577,534.5,E,single,estimated,assumed
+2,DOOR-F2-SAC-207,F2-SAC-207,577,569.0,E,single,estimated,assumed
+2,DOOR-F2-SAC-208,F2-SAC-208,577,603.5,E,single,estimated,assumed
+2,DOOR-F2-SAC-209,F2-SAC-209,577,638.0,E,single,estimated,assumed
+2,DOOR-F2-SAC-210,F2-SAC-210,577,672.5,E,single,estimated,assumed
+2,DOOR-F2-SAC-211,F2-SAC-211,577,707.0,E,single,estimated,assumed
+2,DOOR-F2-SAC-212,F2-SAC-212,577,741.5,E,single,estimated,assumed
+2,DOOR-F2-SAC-213,F2-SAC-213,577,776.0,E,single,estimated,assumed
+2,DOOR-F2-SAC-214,F2-SAC-214,577,810.5,E,single,estimated,assumed
+2,DOOR-F2-SAC-215,F2-SAC-215,624,710.0,W,single,estimated,assumed
+2,DOOR-F2-SAC-216,F2-SAC-216,624,777.5,W,single,estimated,assumed
+2,DOOR-F2-PLAZA-STAIR-NAC,F2-PLAZA-STAIR-NAC,463.0,581,N,open,estimated,none
+2,DOOR-F2-PLAZA-STAIR-SAC,F2-PLAZA-STAIR-SAC,527.0,581,N,open,estimated,none
+2,DOOR-F2-NAC-PLAZA-STAIR,F2-NAC-PLAZA-STAIR,481.5,566,N,open,photo,none
+2,DOOR-F2-SAC-PLAZA-STAIR,F2-SAC-PLAZA-STAIR,508.5,566,N,open,photo,none
+3,DOOR-F3-NAC-LIFT-1A,F3-NAC-LIFT-1A,366,473.5,E,sliding,estimated,none
+3,DOOR-F3-NAC-LIFT-1B,F3-NAC-LIFT-1B,366,488.5,E,sliding,estimated,none
+3,DOOR-F3-NAC-STAIR-1,F3-NAC-STAIR-1,366,503.5,E,single,estimated,assumed
+3,DOOR-F3-NAC-STAIR-2,F3-NAC-STAIR-2,366,645.5,E,single,estimated,assumed
+3,DOOR-F3-NAC-LIFT-2A,F3-NAC-LIFT-2A,366,660.5,E,sliding,estimated,none
+3,DOOR-F3-NAC-LIFT-2B,F3-NAC-LIFT-2B,366,675.5,E,sliding,estimated,none
+3,DOOR-F3-SAC-LIFT-1A,F3-SAC-LIFT-1A,624,491.5,W,sliding,estimated,none
+3,DOOR-F3-SAC-LIFT-1B,F3-SAC-LIFT-1B,624,506.5,W,sliding,estimated,none
+3,DOOR-F3-SAC-STAIR-1,F3-SAC-STAIR-1,624,521.5,W,single,estimated,assumed
+3,DOOR-F3-SAC-STAIR-2,F3-SAC-STAIR-2,624,665.5,W,single,estimated,assumed
+3,DOOR-F3-SAC-LIFT-2A,F3-SAC-LIFT-2A,624,680.5,W,sliding,estimated,none
+3,DOOR-F3-SAC-LIFT-2B,F3-SAC-LIFT-2B,624,695.5,W,sliding,estimated,none
+3,DOOR-F3-ADMIN,F3-ADMIN,384,866,N,double,estimated,assumed
+3,DOOR-F3-ADMIN-2,F3-ADMIN,605,866,N,double,estimated,assumed
+3,DOOR-F3-SAC-301,F3-SAC-301,545,396,S,single,estimated,assumed
+3,DOOR-F3-SAC-302,F3-SAC-302,589,396,S,single,estimated,assumed
+3,DOOR-F3-SAC-303,F3-SAC-303,624,414,W,single,estimated,assumed
+3,DOOR-F3-SAC-WC-1,F3-SAC-WC-1,624,429,W,single,estimated,assumed
+3,DOOR-F3-NAC-WC-1,F3-NAC-WC-1,366,407,E,single,estimated,assumed
+3,DOOR-F3-NAC-311,F3-NAC-311,376,400,S,double,estimated,assumed
+3,DOOR-F3-NAC-301,F3-NAC-301,402,407.0,W,single,estimated,assumed
+3,DOOR-F3-NAC-302,F3-NAC-302,402,452.6,W,single,estimated,assumed
+3,DOOR-F3-NAC-304,F3-NAC-304,402,498.2,W,single,estimated,assumed
+3,DOOR-F3-NAC-303,F3-NAC-303,402,543.8,W,single,estimated,assumed
+3,DOOR-F3-NAC-305,F3-NAC-305,402,589.4,W,single,estimated,assumed
+3,DOOR-F3-NAC-306,F3-NAC-306,402,681.0,W,single,estimated,assumed
+3,DOOR-F3-NAC-307,F3-NAC-307,402,735.667,W,single,estimated,assumed
+3,DOOR-F3-NAC-308,F3-NAC-308,402,790.333,W,single,estimated,assumed
+3,DOOR-F3-NAC-313,F3-NAC-313,366,518.0,E,single,estimated,assumed
+3,DOOR-F3-NAC-314,F3-NAC-314,366,560.333,E,single,estimated,assumed
+3,DOOR-F3-NAC-315,F3-NAC-315,366,602.667,E,single,estimated,assumed
+3,DOOR-F3-NAC-WC-2,F3-NAC-WC-2,366,690,E,single,estimated,assumed
+3,DOOR-F3-NAC-310,F3-NAC-310,366,731.0,E,single,estimated,assumed
+3,DOOR-F3-NAC-309,F3-NAC-309,366,788.0,E,single,estimated,assumed
+3,DOOR-F3-SAC-304,F3-SAC-304,588,437.0,E,single,estimated,assumed
+3,DOOR-F3-SAC-305,F3-SAC-305,588,476.6,E,single,estimated,assumed
+3,DOOR-F3-SAC-306,F3-SAC-306,588,516.2,E,single,estimated,assumed
+3,DOOR-F3-SAC-307,F3-SAC-307,588,555.8,E,single,estimated,assumed
+3,DOOR-F3-SAC-308,F3-SAC-308,588,595.4,E,single,estimated,assumed
+3,DOOR-F3-SAC-309,F3-SAC-309,588,681.0,E,single,estimated,assumed
+3,DOOR-F3-SAC-310,F3-SAC-310,588,735.667,E,single,estimated,assumed
+3,DOOR-F3-SAC-312,F3-SAC-312,588,790.333,E,single,estimated,assumed
+3,DOOR-F3-SAC-316,F3-SAC-316,624,536.0,W,single,estimated,assumed
+3,DOOR-F3-SAC-315,F3-SAC-315,624,579.0,W,single,estimated,assumed
+3,DOOR-F3-SAC-314,F3-SAC-314,624,622.0,W,single,estimated,assumed
+3,DOOR-F3-SAC-WC-2,F3-SAC-WC-2,624,710,W,single,estimated,assumed
+3,DOOR-F3-SAC-311,F3-SAC-311,624,752.0,W,single,estimated,assumed
+3,DOOR-F3-SAC-313,F3-SAC-313,624,798.5,W,single,estimated,assumed
+3,DOOR-F3-NAC-PLAZA-STAIR,F3-NAC-PLAZA-STAIR,464.0,628,S,open,photo,none
+3,DOOR-F3-SAC-PLAZA-STAIR,F3-SAC-PLAZA-STAIR,526.0,628,S,open,photo,none

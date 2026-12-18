@@ -1,0 +1,112 @@
+{
+  "floor1": {
+    "lift": 8,
+    "door": 77,
+    "stair": 6,
+    "room": 56,
+    "hallway": 116
+  },
+  "floor2": {
+    "lift": 8,
+    "door": 56,
+    "stair": 9,
+    "room": 38,
+    "hallway": 67
+  },
+  "floor3": {
+    "lift": 8,
+    "door": 50,
+    "stair": 6,
+    "room": 35,
+    "hallway": 57
+  },
+  "standard": {
+    "destinations": 178,
+    "pairs": 15753,
+    "BFS": "pass",
+    "Dijkstra": "pass",
+    "example": {
+      "cost": 975.4798,
+      "path": [
+        "F1-INFO-DESK",
+        "DOOR-F1-INFO-DESK",
+        "F1-H69",
+        "F1-H51",
+        "F1-H43",
+        "F1-H42",
+        "F1-H59",
+        "DOOR-F1-ADMIN",
+        "F1-H58",
+        "F1-H57",
+        "F1-H56",
+        "F1-H41",
+        "F1-H40",
+        "F1-H39",
+        "F1-H38",
+        "F1-H37",
+        "F1-H36",
+        "F1-H35",
+        "DOOR-F1-NAC-STAIR-1",
+        "F1-NAC-STAIR-1",
+        "F2-NAC-STAIR-1",
+        "F3-NAC-STAIR-1",
+        "DOOR-F3-NAC-STAIR-1",
+        "F3-H5",
+        "F3-H4",
+        "F3-H3",
+        "F3-H2",
+        "F3-H1",
+        "F3-H0",
+        "DOOR-F3-NAC-311",
+        "F3-NAC-311"
+      ]
+    }
+  },
+  "lift_only": {
+    "destinations": 156,
+    "pairs": 12090,
+    "BFS": "pass",
+    "Dijkstra": "pass",
+    "example": {
+      "cost": 1049.4798,
+      "path": [
+        "F1-INFO-DESK",
+        "DOOR-F1-INFO-DESK",
+        "F1-H69",
+        "F1-H51",
+        "F1-H43",
+        "F1-H42",
+        "F1-H59",
+        "DOOR-F1-ADMIN",
+        "F1-H58",
+        "F1-H57",
+        "F1-H56",
+        "F1-H41",
+        "F1-H40",
+        "F1-H39",
+        "F1-H38",
+        "F1-H37",
+        "F1-H36",
+        "F1-H35",
+        "F1-H34",
+        "F1-H33",
+        "F1-H32",
+        "DOOR-F1-NAC-LIFT-1A",
+        "F1-NAC-LIFT-1A",
+        "F2-NAC-LIFT-1A",
+        "F3-NAC-LIFT-1A",
+        "DOOR-F3-NAC-LIFT-1A",
+        "F3-H2",
+        "F3-H1",
+        "F3-H0",
+        "DOOR-F3-NAC-311",
+        "F3-NAC-311"
+      ]
+    }
+  },
+  "nodes": 597,
+  "edges": 642,
+  "doorCount": 183,
+  "wallCrossingsOutsideDoors": 0,
+  "estimatedOpenings": 151
+}

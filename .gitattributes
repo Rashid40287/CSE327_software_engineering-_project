@@ -1,0 +1,2 @@
+# Preserve the approved map and graph bytes on Windows and Unix checkouts.
+backend/campus/map_data/nsu_v7/** -text
